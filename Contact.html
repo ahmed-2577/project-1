@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body>
+    <nav class="bg-slate-950 border-b border-slate-800 fixed w-full z-50">
+
+        <div class="max-w-7xl mx-auto flex justify-between items-center px-6 py-4">
+
+            <h1 class="text-xl font-bold text-blue-400 tracking-wide">
+                Abdo
+            </h1>
+
+            <div class="space-x-8 text-gray-300 font-medium">
+
+                <a href="index.html" class="hover:text-blue-400 transition duration-300">
+                    Home
+                </a>
+
+                <a href="about us.html" class="hover:text-blue-400 transition duration-300">
+                    About
+                </a>
+
+                <a href="skills.html" class="hover:text-blue-400 transition duration-300">
+                    Skills
+                </a>
+
+                <a href="projects.html" class="hover:text-blue-400 transition duration-300">
+                    Projects
+                </a>
+
+                <a href="contact.html" class="hover:text-blue-400 transition duration-300">
+                    Contact
+                </a>
+
+            </div>
+
+        </div>
+    </nav>
+
+    <section class="bg-gray-950">
+
+
+        <!-- Spacer for fixed navbar -->
+        <div class="h-20"></div>
+
+        <!-- Contact Intro -->
+        <section class="text-center py-16 px-6 bg-gray-950">
+            <h1 class="text-4xl font-bold mb-4 text-blue-400">Get in Touch</h1>
+            <p class="text-gray-400 max-w-2xl mx-auto">
+                Have questions or want to work together? Reach out through the form below or connect with me on my
+                social
+                platforms.
+            </p>
+        </section>
+
+        <!-- Contact Content -->
+        <section class="max-w-6xl mx-auto px-6 py-10 grid gap-10 md:grid-cols-2">
+
+            <!-- Contact Form -->
+            <div class="bg-gray-800 rounded-2xl shadow-lg p-8">
+                <h2 class="text-2xl font-bold mb-6 text-blue-400">Send Me a Message</h2>
+                <form action="#" class="space-y-4">
+                    <div>
+                        <label class="block text-gray-300 mb-1" for="name">Name</label>
+                        <input type="text" id="name" placeholder="Your Name"
+                            class="w-full px-4 py-3 rounded-lg bg-gray-700 border border-gray-600 focus:border-blue-400 focus:outline-none transition">
+                    </div>
+                    <div>
+                        <label class="block text-gray-300 mb-1" for="email">Email</label>
+                        <input type="email" id="email" placeholder="Your Email"
+                            class="w-full px-4 py-3 rounded-lg bg-gray-700 border border-gray-600 focus:border-blue-400 focus:outline-none transition">
+                    </div>
+                    <div>
+                        <label class="block text-gray-300 mb-1" for="message">Message</label>
+                        <textarea id="message" rows="5" placeholder="Your Message"
+                            class="w-full px-4 py-3 rounded-lg bg-gray-700 border border-gray-600 focus:border-blue-400 focus:outline-none transition"></textarea>
+                    </div>
+                    <button type="submit"
+                        class="bg-blue-400 hover:bg-blue-500 text-gray-900 font-semibold px-6 py-3 rounded-lg transition w-full">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+
+            <!-- Contact Info -->
+            <div class="bg-gray-800 rounded-2xl shadow-lg p-8 flex flex-col justify-center space-y-6">
+                <h2 class="text-2xl font-bold mb-2 text-blue-400">Connect With Me</h2>
+                <p class="text-gray-300">You can also reach me through my social platforms:</p>
+                <div class="flex space-x-6 text-gray-300">
+                    <a href="https://github.com/AbdoSayed" class="hover:text-blue-400 text-3xl">
+                        <i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/abdo-sayed/" class="hover:text-blue-400 text-3xl">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+                    <a href="mailto:abdo@example.com" class="hover:text-blue-400 text-3xl">
+                        <i class="fa-regular fa-envelope"></i>
+                    </a>
+                </div>
+                <div>
+                    <h3 class="text-gray-300 font-semibold">Email:</h3>
+                    <p class="text-gray-200">abdo@example.com</p>
+                </div>
+            </div>
+
+        </section>
+    </section>
+
+    <footer class="bg-gray-950 text-gray-400 py-10 mt-10">
+        <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center">
+            <div class="mb-6 md:mb-0 text-center md:text-left">
+                <h3 class="text-blue-400 font-bold text-lg mb-2">Abdo</h3>
+                <p>Front-End Developer | Student</p>
+                <p>Building modern web experiences</p>
+            </div>
+            <div class="flex space-x-6 mb-6 md:mb-0">
+                <a href="https://github.com/" target="_blank" class="hover:text-blue-400">GitHub</a>
+                <a href="https://linkedin.com/" target="_blank" class="hover:text-blue-400">LinkedIn</a>
+                <a href="mailto:email@example.com" class="hover:text-blue-400">Email</a>
+            </div>
+            <div class="text-center md:text-right">
+                <p>© 2026 Abdo. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('contactForm').addEventListener('submit', function (e) {
+            e.preventDefault();
+
+            // Get input values
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const message = document.getElementById('message').value.trim();
+
+            // Get error elements
+            const nameError = document.getElementById('nameError');
+            const emailError = document.getElementById('emailError');
+            const messageError = document.getElementById('messageError');
+
+            // Validation flags
+            let valid = true;
+
+            // Validate Name
+            if (name === "") {
+                nameError.classList.remove('hidden');
+                valid = false;
+            } else {
+                nameError.classList.add('hidden');
+            }
+
+            // Validate Email
+            if (email === "" || !emailPattern.test(email)) {
+                emailError.classList.remove('hidden');
+                valid = false;
+            } else {
+                emailError.classList.add('hidden');
+            }
+
+            // Validate Message
+            if (message === "") {
+                messageError.classList.remove('hidden');
+                valid = false;
+            } else {
+                messageError.classList.add('hidden');
+            }
+
+            if (valid) {
+                alert('Thank you! Your message has been sent.');
+                // Here you can add your email sending logic or API call
+                this.reset();
+            }
+        });
+    </script>
+</body>
+
+</html>
